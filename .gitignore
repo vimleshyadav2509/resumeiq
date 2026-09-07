@@ -1,34 +1,9 @@
-# Python
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-.coverage
-htmlcov/
-*.log
-
-# Environments
 .env
 .env.local
-.env.*.local
 .venv/
 venv/
-env/
-ENV/
-
-# Node & Frontend
-node_modules/
-frontend/node_modules/
-dist/
-frontend/dist/
-.vite/
-frontend/.vite/
-
-# Operating System & IDE
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.swp
+.pytest_cache/
+*.log
 
